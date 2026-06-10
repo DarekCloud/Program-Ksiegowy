@@ -1,0 +1,2 @@
+# Program-Ksiegowy
+Ksiegi handlowe
